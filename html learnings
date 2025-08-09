@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>HTML LEARNINGS </title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <style>
+        body {
+            background-color: rgb(235, 217, 226);}
+    </style>
+</head>
+
+<body>
+    <hr>
+    <blockquote>
+        <cdnter>
+            <img src= https://i.pinimg.com/736x/32/72/00/327200a770ed3cf9e2ab267664b93a41.jpg alt="A chart of the tags required to learn"
+                width="500" height="">
+       </cdnter>
+    </blockquote>
+    <h2>These are some basic tags that are to be used in learning HTML</h2>
+    If you are searching for guides, teachers, websites, for learning coding you are welcome in <a href="https://codingal.com">Visit the CODINGAL</a> 
+    <p>
+       Here is a video of codingal, 
+       Check this out!!
+       <iframe width="560" height="315"
+              src="https://www.youtube.com/embed/Y59fqZ6WU6M? autoplay=1&mut=1">      
+        </iframe>
+    </p>
+  <h2>
+   
+    And these are some web development programming tips and tricks for beginners free 
+    <img src="https://i.pinimg.com/736x/16/31/e8/1631e8ff7437577c6e748b99099a7825.jpg" alt="A checklist to become a web developer"
+    width="500" height="">
+
+</h2> 
+</body>
+</html>
